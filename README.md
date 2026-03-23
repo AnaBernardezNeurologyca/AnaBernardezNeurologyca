@@ -4,9 +4,11 @@
 
 ---
 
-# Hi, I'm Ana 👋
+# I'm Ana 👋
 
 Full Stack Developer at [Neurologyca](https://neurologyca.com).
+
+📧 [anabernardez@neurologyca.com](mailto:anabernardez@neurologyca.com)
 
 ---
 
